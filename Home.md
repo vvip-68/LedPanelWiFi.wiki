@@ -1,4 +1,4 @@
-[**FAQ**](https://github.com/vvip-68/LedPanelWiFi/wiki/FAQ)  
+[**ЧаВо / FAQ**](https://github.com/vvip-68/LedPanelWiFi/wiki/FAQ)  
 
 [Варианты устройств. Схемы.](https://github.com/vvip-68/LedPanelWiFi/wiki/Варианты-устройств.-Схемы.)  
 [Сборная матрица](https://github.com/vvip-68/LedPanelWiFi/wiki/Сборная-матрица)   
