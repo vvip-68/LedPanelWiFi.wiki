@@ -11,6 +11,7 @@
 [Настройка получения информации о погоде](https://github.com/vvip-68/LedPanelWiFi/wiki/Настройка-получения-информации-о-погоде)  
 [Настройка бегущей строки](https://github.com/vvip-68/LedPanelWiFi/wiki/Настройка-бегущей-строки)  
 
+[Управление приложением](https://github.com/vvip-68/LedPanelWiFi/wiki/Управление-приложением)  
 
 [JinxFramer - редактор анимации, роликов, картинок пользователя](https://github.com/vvip-68/LedPanelWiFi/wiki/JinxFramer---редактор-анимации,-роликов,-картинок)  
 [Загрузка данных в файловую систему МК](https://github.com/vvip-68/LedPanelWiFi/wiki/Загрузка-данных-в-файловую-систему-МК)  
