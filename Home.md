@@ -1,3 +1,5 @@
+[**FAQ**](https://github.com/vvip-68/LedPanelWiFi/wiki/FAQ)  
+
 [Варианты устройств. Схемы.](https://github.com/vvip-68/LedPanelWiFi/wiki/Варианты-устройств.-Схемы.)  
 [Сборная матрица](https://github.com/vvip-68/LedPanelWiFi/wiki/Сборная-матрица)   
 [Сборная матрица, состоящая из матриц разного типа и размера](https://github.com/vvip-68/LedPanelWiFi/wiki/Сборная-матрица,-состоящая-из-матриц-разного-типа-и-размера)   
@@ -32,6 +34,4 @@
 
 
 [Продвинутый уровень. Использование портов МК](https://github.com/vvip-68/LedPanelWiFi/wiki/Продвинутый-уровень.-Использование-портов-микроконтроллера.) 
-
-[FAQ](https://github.com/vvip-68/LedPanelWiFi/wiki/FAQ)  
 
