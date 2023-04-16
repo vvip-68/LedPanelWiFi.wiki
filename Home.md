@@ -12,6 +12,7 @@
 [Настройка языка интерфейса](https://github.com/vvip-68/LedPanelWiFi/wiki/Язык-интерфейса)  
 [Настройка получения информации о погоде](https://github.com/vvip-68/LedPanelWiFi/wiki/Настройка-получения-информации-о-погоде)  
 [Настройка бегущей строки](https://github.com/vvip-68/LedPanelWiFi/wiki/Настройка-бегущей-строки)  
+[Подготовка звуковых файлов](https://github.com/vvip-68/LedPanelWiFi/wiki/Звуки-будильника)  
 
 [Управление приложением](https://github.com/vvip-68/LedPanelWiFi/wiki/Управление-приложением)  
 
