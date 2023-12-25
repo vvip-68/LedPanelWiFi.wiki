@@ -3,7 +3,7 @@
 ### По материалам пользователей **247760** и **7918514** в [issue #166](https://github.com/vvip-68/GyverPanelWiFi/issues/166#issuecomment-986279874), a так же **saippuakauppias** и **HuskySmile** [discussion #50](https://github.com/vvip-68/LedPanelWiFi/discussions/50#discussioncomment-7939697)
 
 
-## 247760:
+## [247760](https://github.com/vvip-68/GyverPanelWiFi/issues/166#issuecomment-986279874):
 
 В двух словах, начало такое, а дальше как и с другими вариантами в JINX:  
 Предварительная базовая настройка под Вашу гирлянду. И погнали.
@@ -24,7 +24,7 @@
 
 [![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/wy_lokJMGOI)
 
-## 7918514:
+## [7918514](https://github.com/vvip-68/GyverPanelWiFi/issues/166#issuecomment-986269325):
 
 Я Джинксом граблю видео с ютюба. Нахожу какую-нибудь анимацию компьютерную и в Джинксе включаю захват экрана.  
 Некоторые получаются  даже ничего...  
