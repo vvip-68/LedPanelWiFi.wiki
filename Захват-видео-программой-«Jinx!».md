@@ -13,16 +13,16 @@
 4. Появится новое окошко: **Capture Screen** с кнопкой **Close**
 5. Это окошко тянется за углы, это и есть площадь видеозахвата, т.е. как только вы растянете его на размер окна ролика с Ютуба или видеоплеера, жмёте **Close**, окошко пропадёт. 
 
-![image](https://github.com/vvip-68/LedPanelWiFi/blob/main/wiki/Jinx/video-01.png)
+![image](Jinx/video-01.png)
 
 6. Вы увидите в программе (окно с размерами Вашей гирлянды) то что она захватывает.  
 Саму JINX утяните вниз экрана, чтобы она не попадала в видеозахват.
 
-![image](https://github.com/vvip-68/LedPanelWiFi/blob/main/wiki/Jinx/video-02.png)
+![image](Jinx/video-02.png)
 
 Вот ещё видео, с отображением видеозахвата на панели в режиме реального времени
 
-[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/wy_lokJMGOI)
+[![Watch the video](images/external/d1839aae535e834e.png)](https://youtu.be/wy_lokJMGOI)
 
 ## [7918514](https://github.com/vvip-68/GyverPanelWiFi/issues/166#issuecomment-986269325):
 

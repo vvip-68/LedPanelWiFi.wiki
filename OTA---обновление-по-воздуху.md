@@ -9,7 +9,7 @@ Over the Air (ОТА).
 
 ## Обновление по воздуху
 
-![OTA](https://github.com/vvip-68/LedPanelWiFi/blob/main/wiki/OTA/picture-1.png)
+![OTA](OTA/picture-1.png)
 
 Для беспроводного обновления прошивки выполните следующие шаги:  
 
@@ -43,7 +43,7 @@ Arduino IDE. Во всяком случае замечено, что Arduino IDE
 
 Дождитесь завершения компиляции скетча и окончании его загрузки в микроконтроллер по воздуху.  
 
-![OTA](https://github.com/vvip-68/LedPanelWiFi/blob/main/wiki/OTA/picture-2.png)
+![OTA](OTA/picture-2.png)
 
 В Arduino IDE вы увидите надпись ***`Uploading...`***, затем **"Загрузка завершена"** в строке статуса терминала Arduino IDE.  
 
@@ -53,7 +53,7 @@ Arduino IDE. Во всяком случае замечено, что Arduino IDE
 К этому моменту у вас уже должны быть [установлены плагины](https://github.com/vvip-68/LedPanelWiFi/wiki/Загрузка-данных-в-файловую-систему-МК) 
 для работы с файловой системой микроконтроллера LittleFS.  
 
-![OTA](https://github.com/vvip-68/LedPanelWiFi/blob/main/wiki/OTA/picture-3.png)
+![OTA](OTA/picture-3.png)
 
 Убедитесь, что в меню **"Инструменты"** в пункте **"Порт"** по прежнему выбран сетевой порт, принадлежащий вашему устройству.
 Нажмите в меню пункт **"ESP8266 LittleFS Data Upload"**, если устройство собрано на микроконтроллере ESP8266 (Wemos d1 mini, NodeMCU) или
@@ -64,7 +64,7 @@ Arduino IDE. Во всяком случае замечено, что Arduino IDE
 Ожидайте завершения операции. После того, как загрузка файлов будет выполнена, в строке статуса терминала Arduino IDE
 появится надпись **"LittleFS Image Uploaded"**.  
 
-![OTA](https://github.com/vvip-68/LedPanelWiFi/blob/main/wiki/OTA/picture-4.png)
+![OTA](OTA/picture-4.png)
 
 Микроконтроллер устройства автоматически перезагрузится и устройство продолжит свою работу.  
 На этом процесс обновления прошивки по воздуху завершен.  

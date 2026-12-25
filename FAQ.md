@@ -172,7 +172,7 @@ template <int DATA_PIN, int T1, int T2, int T3, EOrder RGB_ORDER = RGB, int XTRA
 -----
 
 #### **В**: **Проект собран, скетч загружен в плату. При попытке подключиться к устройству в браузере отображается "Сервер не активен"**  
-![image](https://user-images.githubusercontent.com/39353139/236840474-0503c840-2dec-4e92-b981-056ef8ccb9d8.png)
+![image](images/external/5dfbebe2c911fbab.png)
 
 **О**: Файлы Web-странички должны быть загружены в файловую систему микроконтроллера. Если вы этого не сделали - Web-сервер сообщает вам, что ему нечего отображать. То есть - сервер не активен.  
 
@@ -204,11 +204,11 @@ template <int DATA_PIN, int T1, int T2, int T3, EOrder RGB_ORDER = RGB, int XTRA
 
 1. Распределить вывод на разные пины, каждому пину определить свой порядок цвета.  В интерфейсе это тут - "Настройки", "Оборудование":
 
-![image](https://github.com/user-attachments/assets/6d3cab90-b0e0-4a5d-8d05-b813b0c3fe33)
+![image](images/external/c13d42d8f32315dd.png)
 
 2. Вариант второй. В custom.ino найти вот этот вот кусочек кода:
 
-![image](https://github.com/user-attachments/assets/c82b179d-bbce-4676-88a5-a4808f1606cc)
+![image](images/external/343926ad8e45b672.png)
 
 До и после вызова FastLED.show() вставить два цикла по диодам ленты с другим порядком цветов (который кусок меньше - для того и цикл, а общий порядок цветов настроить в интерфейсе где на картинке выше
 
